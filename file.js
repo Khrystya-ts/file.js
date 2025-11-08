@@ -17,5 +17,5 @@ console.log(first100.join(' '));
 
 console.log('\n----------------------\n');
 
-// Виводимо кожне слово з нового рядка
+// Виводимо кожне слово з абзацу
 first100.forEach(word => console.log(word));
